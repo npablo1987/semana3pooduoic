@@ -1,0 +1,19 @@
+package org.example.models;
+
+public class Producto {
+
+    private int id;
+    private String nombre;
+    private double precio;
+
+    public Producto(int id, String nombre, double precio){
+        this.id = id;
+        this.nombre = nombre;
+        this.precio = precio;
+    }
+
+    public String getDescripcion(){
+        return "["+ id +" ] " + nombre + " - $" + precio;
+    }
+
+}
